@@ -1,30 +1,87 @@
+
+<!-- PROFILE BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1a1a1a&height=160&text=MARCO&fontSize=72&fontColor=F59E0B&fontAlignY=50&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:155e75&height=220&section=header&text=Bismark%20Marco&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Software%20Development&descAlignY=58" width="100%" />
 </p>
 
+<!-- ANIMATED INTRODUCTION -->
 <p align="center">
-  <b>Bismark Marco Aklade</b> · Software Engineer · Ghana 🇬🇭
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Computer+Engineering+Student;Backend+Engineering+Enthusiast;Building+Scalable+Software+Systems" alt="Typing SVG" />
 </p>
+
+## About Me
+
+I'm a Computer Engineering student and software developer based in Ghana, passionate about building scalable, reliable and impactful software solutions.
+
+- Interested in backend engineering and system architecture.
+- Building full-stack web and mobile applications.
+- Exploring DevOps, distributed systems and cloud infrastructure.
+- Learning by studying and rebuilding open-source software.
+- Open to collaboration on impactful projects.
 
 ---
 
-### `> Projects`
+## Languages & Technologies
 
-- **[ZazaPay](https://onzazapay.com)** — co-founder · crypto → local cash Africa
-- **[EduVault](https://eduvaults.app)** — exam services paid with Mobile Money
-- **[ACMS](https://github.com/aklademarco/arrows-management-system)** — church management system 
-
-
-### `> LOADOUT`
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,ts,nestjs,nextjs,postgres,docker,nginx,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,go,java,python,cpp,c,dart&theme=dark" />
 </p>
 
-### `> CONTACT`
+### Frontend Development
 
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,flutter&theme=dark" />
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/aklade-bismark-7426812a1?utm_source=share_via&utm_content=profile&utm_medium=member_ios) · [Email](mailto:aklademarco2@gmail.com).
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mysql&theme=dark" />
+</p>
+
+### DevOps & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,git,github,githubactions,vercel,vscode&theme=dark" />
+</p>
 
 ---
 
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [EduVault](https://eduvaults.app) | Digital education services platform | Next.js, Express, PostgreSQL |
+| [Arrows CMS](https://www.lcciarrows.org) | Church management and attendance system | Next.js, NestJS, Docker |
+| ZazaPay | Cross-border payment platform 
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aklademarco&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aklademarco&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
+</p>
+
+---
+
+## Currently Exploring
+
+- Advanced software architecture
+- Distributed systems
+- Go and Java backend development
+- System design
+- Open-source development
+
+---
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:155e75&height=100&section=footer" width="100%" />
+</p>
