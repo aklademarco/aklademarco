@@ -28,4 +28,3 @@
 
 ---
 
-<p align="center"><sub>Marco</sub></p>
