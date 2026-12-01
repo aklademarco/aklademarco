@@ -66,7 +66,11 @@ I'm a Computer Engineering student and software developer based in Ghana, passio
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aklademarco&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aklademarco&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 ---
