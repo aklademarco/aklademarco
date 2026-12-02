@@ -26,7 +26,7 @@ I'm a Computer Engineering student and software developer based in Ghana, passio
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,go,java,python,cpp,c,dart&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,go,java,python,cpp,c&theme=dark" />
 </p>
 
 ### Frontend Development
